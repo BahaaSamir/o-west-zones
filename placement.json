@@ -1,0 +1,396 @@
+{
+  "width": 2048,
+  "height": 1693,
+  "zones": [
+    {
+      "slug": "core-apartments",
+      "name": "Core Apartments",
+      "x": 785,
+      "y": 505,
+      "width": 205,
+      "height": 186,
+      "sample": [
+        886,
+        594
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "tulwa",
+      "name": "Tulwa",
+      "x": 880,
+      "y": 543,
+      "width": 372,
+      "height": 344,
+      "sample": [
+        1081,
+        689
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "whyt",
+      "name": "Whyt",
+      "x": 915,
+      "y": 966,
+      "width": 417,
+      "height": 410,
+      "sample": [
+        1134,
+        1125
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "spring-valley",
+      "name": "Spring Valley",
+      "x": 460,
+      "y": 1008,
+      "width": 633,
+      "height": 656,
+      "sample": [
+        883,
+        1138
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "green-valley",
+      "name": "Green Valley",
+      "x": 457,
+      "y": 1065,
+      "width": 477,
+      "height": 504,
+      "sample": [
+        659,
+        1277
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "mid-yard",
+      "name": "Mid-Yard",
+      "x": 907,
+      "y": 778,
+      "width": 536,
+      "height": 245,
+      "sample": [
+        1213,
+        900
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "club-residences",
+      "name": "Club Residences",
+      "x": 1326,
+      "y": 977,
+      "width": 371,
+      "height": 304,
+      "sample": [
+        1509,
+        1105
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "club-yard",
+      "name": "Club Yard",
+      "x": 1245,
+      "y": 759,
+      "width": 244,
+      "height": 266,
+      "sample": [
+        1361,
+        866
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "hillside",
+      "name": "Hillside",
+      "x": 984,
+      "y": 1100,
+      "width": 549,
+      "height": 408,
+      "sample": [
+        1365,
+        1275
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "hillside-bliss",
+      "name": "Hillside Bliss",
+      "x": 987,
+      "y": 1275,
+      "width": 368,
+      "height": 231,
+      "sample": [
+        1206,
+        1385
+      ],
+      "boundarySource": "O West neighborhoods reference"
+    },
+    {
+      "slug": "east-residential",
+      "name": "East · Residential",
+      "x": 1358,
+      "y": 585,
+      "width": 230,
+      "height": 243,
+      "sample": [
+        1462,
+        713
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "o-views",
+      "name": "O Views",
+      "x": 303,
+      "y": 793,
+      "width": 439,
+      "height": 469,
+      "sample": [
+        518,
+        992
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "west-entry",
+      "name": "West · Entrance",
+      "x": 293,
+      "y": 699,
+      "width": 446,
+      "height": 304,
+      "sample": [
+        643,
+        755
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "west-central",
+      "name": "West · Central",
+      "x": 551,
+      "y": 698,
+      "width": 361,
+      "height": 209,
+      "sample": [
+        836,
+        827
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "west-gardens",
+      "name": "West · Gardens",
+      "x": 651,
+      "y": 895,
+      "width": 267,
+      "height": 129,
+      "sample": [
+        762,
+        959
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "northwest-gateway",
+      "name": "Northwest · Gateway",
+      "x": 644,
+      "y": 596,
+      "width": 246,
+      "height": 195,
+      "sample": [
+        772,
+        700
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "northwest-open",
+      "name": "Northwest · Open parcel",
+      "x": 894,
+      "y": 411,
+      "width": 218,
+      "height": 161,
+      "sample": [
+        1016,
+        493
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "northwest-residences",
+      "name": "Northwest · Residences",
+      "x": 1026,
+      "y": 345,
+      "width": 172,
+      "height": 196,
+      "sample": [
+        1116,
+        426
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "north-residences",
+      "name": "North · Residences",
+      "x": 1121,
+      "y": 233,
+      "width": 209,
+      "height": 307,
+      "sample": [
+        1241,
+        368
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "north-central",
+      "name": "North · Central",
+      "x": 1183,
+      "y": 528,
+      "width": 182,
+      "height": 288,
+      "sample": [
+        1282,
+        752
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "central-west",
+      "name": "Central · West",
+      "x": 894,
+      "y": 706,
+      "width": 180,
+      "height": 198,
+      "sample": [
+        959,
+        839
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-gate",
+      "name": "East · Gate",
+      "x": 1311,
+      "y": 292,
+      "width": 290,
+      "height": 286,
+      "sample": [
+        1399,
+        463
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-north-avenue",
+      "name": "East · North avenue",
+      "x": 1428,
+      "y": 466,
+      "width": 263,
+      "height": 238,
+      "sample": [
+        1528,
+        571
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-park",
+      "name": "East · Park",
+      "x": 1266,
+      "y": 533,
+      "width": 327,
+      "height": 232,
+      "sample": [
+        1351,
+        614
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-upper-block",
+      "name": "East · Upper block",
+      "x": 1578,
+      "y": 617,
+      "width": 217,
+      "height": 209,
+      "sample": [
+        1682,
+        714
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-courtyards",
+      "name": "East · Courtyards",
+      "x": 1690,
+      "y": 714,
+      "width": 240,
+      "height": 219,
+      "sample": [
+        1794,
+        815
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-north-campus",
+      "name": "East · North campus",
+      "x": 1449,
+      "y": 718,
+      "width": 238,
+      "height": 163,
+      "sample": [
+        1575,
+        791
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-south-campus",
+      "name": "East · South campus",
+      "x": 1559,
+      "y": 821,
+      "width": 314,
+      "height": 236,
+      "sample": [
+        1748,
+        947
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "east-sports",
+      "name": "East · Sports grounds",
+      "x": 1439,
+      "y": 843,
+      "width": 294,
+      "height": 247,
+      "sample": [
+        1528,
+        919
+      ],
+      "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "central-east-gardens",
+      "name": "Central · East gardens",
+      "x": 1177,
+      "y": 943,
+      "width": 222,
+      "height": 161,
+      "sample": [
+        1305,
+        1007
+      ],
+      "boundarySource": "Mapped from client JPG"
+    }
+  ]
+}

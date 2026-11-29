@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #10243c; color: white; font-family: Arial, sans-serif; }
+main { min-height: 100svh; display: grid; place-items: center; }
+#map { display: block; height: 100svh; width: 100%; touch-action: manipulation; }
+.outlines, #active-line { fill: none; stroke: white; stroke-width: 2.2; stroke-linejoin: round; }
+.veil, .highlight { opacity: 0; transition: opacity 140ms ease; }
+.is-active .veil { opacity: .84; }
+.is-active .highlight { opacity: 1; }
+#active-line { stroke-width: 2.8; }
+.targets path { fill: transparent; stroke: none; pointer-events: fill; outline: none; }
+#caption { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); padding: .55em .9em; border-radius: .35em; color: #10243c; background: white; pointer-events: none; font-size: 14px; }
+#caption:empty { display: none; }
+#verification { position: fixed; top: 8px; left: 8px; margin: 0; padding: 12px; border-radius: 4px; background: #10243cf2; color: white; font: 12px/1.4 monospace; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) { .veil, .highlight { transition: none; } }

@@ -1,438 +1,525 @@
 {
-  "width": 2048,
-  "height": 1693,
+  "width": 1600,
+  "height": 1322,
   "zones": [
     {
-      "slug": "core-apartments",
-      "name": "Core Apartments",
-      "x": 785,
-      "y": 505,
-      "width": 205,
-      "height": 186,
+      "name": "Core 1",
+      "slug": "core-1",
+      "x": 608,
+      "y": 386,
+      "width": 168,
+      "height": 147,
+      "d": "M610 463L714 388L774 441L759 455L698 525L687 531Z",
       "sample": [
-        886,
-        594
+        686,
+        466
       ],
-      "boundarySource": "O West neighborhoods reference"
+      "kind": "phase"
     },
     {
-      "slug": "tulwa",
+      "name": "Core 2",
+      "slug": "core-2",
+      "x": 712,
+      "y": 315,
+      "width": 175,
+      "height": 128,
+      "d": "M714 388L813 317L885 418L829 421L774 441Z",
+      "sample": [
+        800,
+        383
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Core 3",
+      "slug": "core-3",
+      "x": 811,
+      "y": 267,
+      "width": 147,
+      "height": 153,
+      "d": "M813 317L878 269L935 326L935 337L925 344L925 403L930 412L956 413L885 418Z",
+      "sample": [
+        881,
+        335
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "NUCA Share",
+      "slug": "nuca-share",
+      "x": 876,
+      "y": 215,
+      "width": 160,
+      "height": 199,
+      "d": "M878 269L952 217L1024 280L1027 323L1034 353L1028 393L1021 404L1011 409L931 412L925 405L925 344L935 336L935 326Z",
+      "sample": [
+        982,
+        357
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Residential Parcel A",
+      "slug": "residential-parcel-a",
+      "x": 705,
+      "y": 418,
+      "width": 306,
+      "height": 159,
+      "d": "M707 536L773 458L784 450L827 432L996 420L1009 438L993 476L986 518L982 524L948 541L935 545L867 545L830 547L774 560L717 575L709 559Z",
+      "sample": [
+        929,
+        484
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Town Park",
+      "slug": "town-park",
+      "x": 512,
+      "y": 506,
+      "width": 132,
+      "height": 105,
+      "d": "M514 536L522 526L544 512L557 508L566 511L638 581L642 588L638 594L595 609L573 609L533 577L525 563L521 545Z",
+      "sample": [
+        560,
+        554
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Boutique Parcel",
+      "slug": "boutique-parcel",
+      "x": 421,
+      "y": 544,
+      "width": 142,
+      "height": 73,
+      "d": "M423 597L492 546L517 566L561 608L561 614L527 615L426 610Z",
+      "sample": [
+        491,
+        584
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Residential Parcel B",
+      "slug": "residential-parcel-b",
+      "x": 444,
+      "y": 551,
+      "width": 275,
+      "height": 250,
+      "d": "M446 632L453 620L536 626L572 624L619 611L662 588L691 553L702 562L708 581L717 757L713 781L702 791L625 790L574 799L566 795Z",
+      "sample": [
+        624,
+        701
+      ],
+      "kind": "phase"
+    },
+    {
       "name": "Tulwa",
-      "x": 880,
-      "y": 543,
-      "width": 372,
-      "height": 344,
+      "slug": "tulwa",
+      "x": 733,
+      "y": 531,
+      "width": 325,
+      "height": 150,
+      "d": "M735 579L782 566L830 554L876 550L941 551L964 544L983 534L991 533L1007 554L1054 594L1056 601L1051 607L848 679Z",
       "sample": [
-        1081,
-        689
+        861,
+        611
       ],
-      "boundarySource": "O West neighborhoods reference"
+      "kind": "phase"
     },
     {
-      "slug": "whyt",
-      "name": "Whyt",
-      "x": 915,
-      "y": 966,
-      "width": 417,
-      "height": 410,
+      "name": "The Yard",
+      "slug": "the-yard",
+      "x": 719,
+      "y": 690,
+      "width": 177,
+      "height": 101,
+      "d": "M721 781L727 753L727 707L736 698L823 692L894 756L724 789L721 788Z",
       "sample": [
-        1134,
-        1125
+        769,
+        738
       ],
-      "boundarySource": "O West neighborhoods reference"
+      "kind": "phase"
     },
     {
-      "slug": "spring-valley",
-      "name": "Spring Valley",
-      "x": 460,
-      "y": 1008,
-      "width": 633,
-      "height": 656,
-      "sample": [
-        883,
-        1138
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "green-valley",
-      "name": "Green Valley",
-      "x": 457,
-      "y": 1065,
-      "width": 477,
-      "height": 504,
-      "sample": [
-        659,
-        1277
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
+      "name": "Mid Yard",
       "slug": "mid-yard",
-      "name": "Mid-Yard",
-      "x": 907,
-      "y": 778,
-      "width": 536,
-      "height": 245,
+      "x": 821,
+      "y": 640,
+      "width": 198,
+      "height": 118,
+      "d": "M823 692L850 684L904 666L976 642L1017 731L1001 738L951 747L894 756Z",
       "sample": [
-        979,
-        948
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "club-residences",
-      "name": "Club Residences",
-      "x": 1326,
-      "y": 977,
-      "width": 371,
-      "height": 304,
-      "sample": [
-        1509,
-        1105
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "club-yard",
-      "name": "Club Yard",
-      "x": 1245,
-      "y": 759,
-      "width": 244,
-      "height": 266,
-      "sample": [
-        1361,
-        866
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "hillside",
-      "name": "Hillside",
-      "x": 984,
-      "y": 1100,
-      "width": 549,
-      "height": 408,
-      "sample": [
-        1365,
-        1275
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "hillside-bliss",
-      "name": "Hillside Bliss",
-      "x": 987,
-      "y": 1275,
-      "width": 368,
-      "height": 231,
-      "sample": [
-        1206,
-        1385
-      ],
-      "boundarySource": "O West neighborhoods reference"
-    },
-    {
-      "slug": "east-residential",
-      "name": "East \u00b7 Residential",
-      "x": 1358,
-      "y": 585,
-      "width": 230,
-      "height": 243,
-      "sample": [
-        1462,
-        713
-      ],
-      "boundarySource": "Mapped from client JPG"
-    },
-    {
-      "slug": "o-views",
-      "name": "O Views",
-      "x": 303,
-      "y": 793,
-      "width": 439,
-      "height": 469,
-      "sample": [
-        518,
-        992
-      ],
-      "boundarySource": "Mapped from client JPG"
-    },
-    {
-      "slug": "west-entry",
-      "name": "West \u00b7 Entrance",
-      "x": 293,
-      "y": 699,
-      "width": 446,
-      "height": 304,
-      "sample": [
-        643,
-        755
-      ],
-      "boundarySource": "Mapped from client JPG"
-    },
-    {
-      "slug": "west-central",
-      "name": "West \u00b7 Central",
-      "x": 551,
-      "y": 698,
-      "width": 361,
-      "height": 209,
-      "sample": [
-        836,
-        827
-      ],
-      "boundarySource": "Mapped from client JPG"
-    },
-    {
-      "slug": "west-gardens",
-      "name": "West \u00b7 Gardens",
-      "x": 651,
-      "y": 895,
-      "width": 267,
-      "height": 129,
-      "sample": [
-        762,
-        959
-      ],
-      "boundarySource": "Mapped from client JPG"
-    },
-    {
-      "slug": "northwest-gateway",
-      "name": "Northwest \u00b7 Gateway",
-      "x": 644,
-      "y": 596,
-      "width": 246,
-      "height": 195,
-      "sample": [
-        772,
+        949,
         700
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase",
+      "detail": "mid-yard/"
     },
     {
-      "slug": "northwest-open",
-      "name": "Northwest \u00b7 Open parcel",
-      "x": 894,
-      "y": 411,
-      "width": 218,
-      "height": 161,
+      "name": "Club Yard",
+      "slug": "club-yard",
+      "x": 974,
+      "y": 609,
+      "width": 138,
+      "height": 124,
+      "d": "M976 642L1054 611L1066 611L1077 614L1107 638L1110 648L1108 656L1040 716L1017 731Z",
       "sample": [
-        1016,
-        493
+        1034,
+        665
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "northwest-residences",
-      "name": "Northwest \u00b7 Residences",
-      "x": 1026,
-      "y": 345,
-      "width": 172,
-      "height": 196,
+      "name": "Commercial Strip",
+      "slug": "commercial-strip",
+      "x": 1037,
+      "y": 321,
+      "width": 222,
+      "height": 214,
+      "d": "M1045 326L1051 323L1255 507L1257 515L1253 523L1242 533L1231 533L1223 531L1125 452L1108 439L1082 426L1040 413L1039 406L1046 366Z",
       "sample": [
-        1116,
-        426
+        1075,
+        389
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "north-residences",
-      "name": "North \u00b7 Residences",
-      "x": 1121,
-      "y": 233,
-      "width": 209,
-      "height": 307,
+      "name": "MF-14",
+      "slug": "mf-14",
+      "x": 1000,
+      "y": 423,
+      "width": 133,
+      "height": 158,
+      "d": "M1027 430L1037 425L1050 425L1074 431L1106 443L1129 463L1131 469L1112 487L1060 579L1020 548L1006 534L1002 521L1004 496L1012 467Z",
       "sample": [
-        1241,
-        368
+        1060,
+        479
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "north-central",
-      "name": "North \u00b7 Central",
-      "x": 1183,
-      "y": 528,
-      "width": 182,
-      "height": 288,
+      "name": "OBD Phase 2",
+      "slug": "obd-phase-2",
+      "x": 1058,
+      "y": 467,
+      "width": 121,
+      "height": 132,
+      "d": "M1131 469L1177 510L1155 534L1114 579L1083 597L1060 579L1087 533L1110 493Z",
       "sample": [
-        1282,
-        752
+        1132,
+        515
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "central-west",
-      "name": "Central \u00b7 West",
-      "x": 894,
-      "y": 706,
+      "name": "OBD Phase 1",
+      "slug": "obd-phase-1",
+      "x": 1081,
+      "y": 508,
+      "width": 139,
+      "height": 124,
+      "d": "M1177 510L1218 547L1215 557L1140 624L1130 630L1121 630L1083 597Z",
+      "sample": [
+        1169,
+        558
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "MF-13",
+      "slug": "mf-13",
+      "x": 1150,
+      "y": 562,
       "width": 180,
-      "height": 198,
+      "height": 133,
+      "d": "M1152 639L1229 569L1240 564L1326 639L1328 646L1292 688L1284 693L1275 690L1262 679L1207 661L1167 658L1155 653Z",
       "sample": [
-        959,
-        839
+        1240,
+        624
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-gate",
-      "name": "East \u00b7 Gate",
-      "x": 1311,
-      "y": 292,
-      "width": 290,
-      "height": 286,
+      "name": "Seoudi",
+      "slug": "seoudi",
+      "x": 1292,
+      "y": 564,
+      "width": 83,
+      "height": 70,
+      "d": "M1294 600L1322 566L1330 569L1339 566L1373 597L1341 631L1332 632Z",
       "sample": [
-        1399,
-        463
+        1334,
+        598
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-north-avenue",
-      "name": "East \u00b7 North avenue",
-      "x": 1428,
-      "y": 466,
-      "width": 263,
-      "height": 238,
+      "name": "Educational Zone",
+      "slug": "educational-zone",
+      "x": 1286,
+      "y": 596,
+      "width": 168,
+      "height": 187,
+      "d": "M1288 690L1376 598L1452 666L1447 675L1412 730L1371 773L1358 781L1351 776L1290 705Z",
       "sample": [
-        1528,
-        571
+        1362,
+        698
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-park",
-      "name": "East \u00b7 Park",
-      "x": 1266,
-      "y": 533,
-      "width": 327,
-      "height": 232,
+      "name": "Club Phase 2",
+      "slug": "club-phase-2",
+      "x": 1072,
+      "y": 655,
+      "width": 133,
+      "height": 128,
+      "d": "M1074 697L1126 657L1178 671L1176 685L1170 688L1170 711L1187 728L1202 737L1203 766L1140 781L1134 776Z",
       "sample": [
-        1351,
-        614
+        1130,
+        705
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-upper-block",
-      "name": "East \u00b7 Upper block",
-      "x": 1578,
-      "y": 617,
-      "width": 217,
-      "height": 209,
+      "name": "Club Phase 1",
+      "slug": "club-phase-1",
+      "x": 1168,
+      "y": 669,
+      "width": 172,
+      "height": 156,
+      "d": "M1178 671L1209 672L1257 678L1269 685L1280 698L1286 710L1338 784L1312 806L1303 811L1278 804L1242 823L1237 785L1203 766L1202 737L1187 728L1170 711L1170 688L1176 685Z",
       "sample": [
-        1682,
-        714
+        1250,
+        739
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-courtyards",
-      "name": "East \u00b7 Courtyards",
-      "x": 1690,
-      "y": 714,
-      "width": 240,
-      "height": 219,
+      "name": "MF-18",
+      "slug": "mf-18",
+      "x": 1240,
+      "y": 782,
+      "width": 107,
+      "height": 111,
+      "d": "M1242 823L1278 804L1303 811L1312 806L1338 784L1345 792L1345 801L1315 854L1281 889L1271 891L1265 886L1248 853Z",
       "sample": [
-        1794,
-        815
+        1280,
+        842
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-north-campus",
-      "name": "East \u00b7 North campus",
-      "x": 1449,
-      "y": 718,
-      "width": 238,
-      "height": 163,
+      "name": "Club Residence",
+      "slug": "club-residence",
+      "x": 1042,
+      "y": 767,
+      "width": 227,
+      "height": 173,
+      "d": "M1044 857L1079 809L1094 795L1111 786L1206 769L1234 784L1246 851L1255 879L1267 899L1265 907L1233 938L1176 894L1157 893L1146 903L1125 927Z",
       "sample": [
-        1575,
+        1182,
+        835
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "In-Kind",
+      "slug": "in-kind",
+      "x": 1123,
+      "y": 891,
+      "width": 112,
+      "height": 96,
+      "d": "M1125 927L1146 903L1157 893L1176 894L1233 938L1189 985Z",
+      "sample": [
+        1187,
+        941
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Hill Side",
+      "slug": "hill-side",
+      "x": 939,
+      "y": 863,
+      "width": 243,
+      "height": 247,
+      "d": "M941 999L1040 865L1180 995L1112 1068L1084 1095L1060 1108L1037 1092L1015 1070L1000 1048L977 1035L964 1022L954 1010Z",
+      "sample": [
+        1065,
+        999
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "The Hill",
+      "slug": "the-hill",
+      "x": 879,
+      "y": 997,
+      "width": 183,
+      "height": 147,
+      "d": "M882 1065L903 1052L925 1034L941 999L954 1010L964 1022L977 1035L1000 1048L1015 1070L1037 1092L1060 1108L939 1142L925 1127L893 1110L884 1099L881 1085L886 1075Z",
+      "sample": [
+        951,
+        1081
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Bliss",
+      "slug": "bliss",
+      "x": 782,
+      "y": 1063,
+      "width": 159,
+      "height": 106,
+      "d": "M785 1119L882 1065L886 1075L881 1085L884 1099L893 1110L925 1127L939 1142L864 1160L819 1167L806 1167L799 1162L784 1129Z",
+      "sample": [
+        854,
+        1123
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "WHYT",
+      "slug": "whyt",
+      "x": 579,
+      "y": 761,
+      "width": 459,
+      "height": 351,
+      "d": "M581 809L623 801L699 801L716 807L728 797L925 763L1036 858L940 992L915 1027L897 1043L780 1110L773 1107L747 1066L730 1044L681 1005L650 978L633 957L621 931L614 896L610 860L601 838Z",
+      "sample": [
+        811,
+        927
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "Park Side",
+      "slug": "park-side",
+      "x": 282,
+      "y": 628,
+      "width": 203,
+      "height": 331,
+      "d": "M284 745L298 713L312 697L410 630L440 636L483 693L453 714L403 745L390 776L389 814L395 847L408 879L429 905L370 953L361 957L350 955L319 921L303 896L293 862L287 818Z",
+      "sample": [
+        340,
+        754
+      ],
+      "kind": "phase"
+    },
+    {
+      "name": "O Views",
+      "slug": "o-views",
+      "x": 387,
+      "y": 691,
+      "width": 177,
+      "height": 216,
+      "d": "M483 693L559 797L562 805L557 814L429 905L408 879L395 847L389 814L390 776L403 745L453 714Z",
+      "sample": [
+        465,
         791
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-south-campus",
-      "name": "East \u00b7 South campus",
-      "x": 1559,
-      "y": 821,
-      "width": 314,
-      "height": 236,
+      "name": "Spring Valley",
+      "slug": "spring-valley",
+      "x": 368,
+      "y": 822,
+      "width": 215,
+      "height": 273,
+      "d": "M370 968L558 828L567 824L578 824L581 850L567 879L553 917L517 1010L530 1013L530 1031L469 1014L460 1028L473 1037L468 1048L527 1071L517 1093L483 1083L447 1080L411 1034L374 983L370 976Z",
       "sample": [
-        1748,
-        947
+        476,
+        958
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "east-sports",
-      "name": "East \u00b7 Sports grounds",
-      "x": 1439,
-      "y": 843,
-      "width": 294,
-      "height": 247,
+      "name": "Green Valley",
+      "slug": "green-valley",
+      "x": 445,
+      "y": 822,
+      "width": 266,
+      "height": 388,
+      "d": "M578 824L601 855L609 879L613 914L622 945L640 975L666 997L702 1029L709 1038L673 1071L648 1092L613 1104L585 1065L568 1088L569 1101L584 1131L586 1162L591 1208L548 1183L518 1156L447 1080L483 1083L517 1093L527 1071L468 1048L473 1037L460 1028L469 1014L530 1031L530 1013L517 1010L553 917L567 879L581 850Z",
       "sample": [
-        1528,
-        919
+        589,
+        1006
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "central-east-gardens",
-      "name": "Central \u00b7 East gardens",
-      "x": 1177,
-      "y": 943,
-      "width": 222,
-      "height": 161,
+      "name": "Royal Valley",
+      "slug": "royal-valley",
+      "x": 566,
+      "y": 1036,
+      "width": 258,
+      "height": 254,
+      "d": "M585 1065L613 1104L648 1092L673 1071L709 1038L729 1054L750 1079L775 1121L785 1150L786 1172L796 1184L808 1191L822 1229L813 1247L801 1255L754 1267L718 1280L667 1288L641 1276L634 1266L631 1248L621 1231L591 1208L586 1162L584 1131L569 1101L568 1088Z",
       "sample": [
-        1305,
-        1007
+        694,
+        1174
       ],
-      "boundarySource": "Mapped from client JPG"
+      "kind": "phase"
     },
     {
-      "slug": "mid-park",
-      "name": "Mid Park",
-      "parentPhase": "Mid Yard",
-      "x": 1051.75,
-      "y": 841.75,
-      "width": 137.25,
-      "height": 100.5,
+      "name": "Unlabelled parcel · west of Tulwa",
+      "slug": "unlabelled-parcel-west-of-tulwa",
+      "x": 718,
+      "y": 580,
+      "width": 120,
+      "height": 113,
+      "d": "M725 582L836 683L746 691L734 688L723 678L720 610L720 593Z",
       "sample": [
-        1115,
-        898
+        756,
+        656
       ],
-      "assetScale": 4
+      "kind": "unlabelled"
     },
     {
-      "slug": "o-riva",
-      "name": "O Riva",
-      "parentPhase": "Mid Yard",
-      "x": 1114.5,
-      "y": 869.0,
-      "width": 186.75,
-      "height": 99.75,
+      "name": "Unlabelled parcel · south of Mid Yard",
+      "slug": "unlabelled-parcel-south-of-mid-yard",
+      "x": 938,
+      "y": 727,
+      "width": 160,
+      "height": 126,
+      "d": "M940 758L1003 746L1036 729L1096 792L1076 809L1041 851Z",
       "sample": [
-        1220,
-        922
+        1028,
+        781
       ],
-      "assetScale": 4
+      "kind": "unlabelled"
     },
     {
-      "slug": "mid-yard-detail",
-      "name": "Mid Yard",
-      "parentPhase": "Mid Yard",
-      "x": 1165.0,
-      "y": 819.0,
-      "width": 110.0,
-      "height": 95.25,
+      "name": "Unlabelled parcel · beside Seoudi",
+      "slug": "unlabelled-parcel-beside-seoudi",
+      "x": 1253,
+      "y": 532,
+      "width": 71,
+      "height": 70,
+      "d": "M1256 545L1267 535L1280 534L1290 537L1322 566L1294 600L1258 569L1255 564Z",
       "sample": [
-        1232,
-        857
+        1291,
+        568
       ],
-      "assetScale": 4
+      "kind": "unlabelled"
+    },
+    {
+      "name": "Mosque",
+      "slug": "mosque",
+      "x": 1185,
+      "y": 673,
+      "width": 81,
+      "height": 27,
+      "d": "M1187 675L1264 675L1264 698L1187 698Z",
+      "sample": [
+        1199,
+        687
+      ],
+      "kind": "facility"
     }
   ]
 }

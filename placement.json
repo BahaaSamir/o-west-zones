@@ -75,8 +75,8 @@
       "width": 536,
       "height": 245,
       "sample": [
-        1213,
-        900
+        979,
+        948
       ],
       "boundarySource": "O West neighborhoods reference"
     },
@@ -134,7 +134,7 @@
     },
     {
       "slug": "east-residential",
-      "name": "East · Residential",
+      "name": "East \u00b7 Residential",
       "x": 1358,
       "y": 585,
       "width": 230,
@@ -160,7 +160,7 @@
     },
     {
       "slug": "west-entry",
-      "name": "West · Entrance",
+      "name": "West \u00b7 Entrance",
       "x": 293,
       "y": 699,
       "width": 446,
@@ -173,7 +173,7 @@
     },
     {
       "slug": "west-central",
-      "name": "West · Central",
+      "name": "West \u00b7 Central",
       "x": 551,
       "y": 698,
       "width": 361,
@@ -186,7 +186,7 @@
     },
     {
       "slug": "west-gardens",
-      "name": "West · Gardens",
+      "name": "West \u00b7 Gardens",
       "x": 651,
       "y": 895,
       "width": 267,
@@ -199,7 +199,7 @@
     },
     {
       "slug": "northwest-gateway",
-      "name": "Northwest · Gateway",
+      "name": "Northwest \u00b7 Gateway",
       "x": 644,
       "y": 596,
       "width": 246,
@@ -212,7 +212,7 @@
     },
     {
       "slug": "northwest-open",
-      "name": "Northwest · Open parcel",
+      "name": "Northwest \u00b7 Open parcel",
       "x": 894,
       "y": 411,
       "width": 218,
@@ -225,7 +225,7 @@
     },
     {
       "slug": "northwest-residences",
-      "name": "Northwest · Residences",
+      "name": "Northwest \u00b7 Residences",
       "x": 1026,
       "y": 345,
       "width": 172,
@@ -238,7 +238,7 @@
     },
     {
       "slug": "north-residences",
-      "name": "North · Residences",
+      "name": "North \u00b7 Residences",
       "x": 1121,
       "y": 233,
       "width": 209,
@@ -251,7 +251,7 @@
     },
     {
       "slug": "north-central",
-      "name": "North · Central",
+      "name": "North \u00b7 Central",
       "x": 1183,
       "y": 528,
       "width": 182,
@@ -264,7 +264,7 @@
     },
     {
       "slug": "central-west",
-      "name": "Central · West",
+      "name": "Central \u00b7 West",
       "x": 894,
       "y": 706,
       "width": 180,
@@ -277,7 +277,7 @@
     },
     {
       "slug": "east-gate",
-      "name": "East · Gate",
+      "name": "East \u00b7 Gate",
       "x": 1311,
       "y": 292,
       "width": 290,
@@ -290,7 +290,7 @@
     },
     {
       "slug": "east-north-avenue",
-      "name": "East · North avenue",
+      "name": "East \u00b7 North avenue",
       "x": 1428,
       "y": 466,
       "width": 263,
@@ -303,7 +303,7 @@
     },
     {
       "slug": "east-park",
-      "name": "East · Park",
+      "name": "East \u00b7 Park",
       "x": 1266,
       "y": 533,
       "width": 327,
@@ -316,7 +316,7 @@
     },
     {
       "slug": "east-upper-block",
-      "name": "East · Upper block",
+      "name": "East \u00b7 Upper block",
       "x": 1578,
       "y": 617,
       "width": 217,
@@ -329,7 +329,7 @@
     },
     {
       "slug": "east-courtyards",
-      "name": "East · Courtyards",
+      "name": "East \u00b7 Courtyards",
       "x": 1690,
       "y": 714,
       "width": 240,
@@ -342,7 +342,7 @@
     },
     {
       "slug": "east-north-campus",
-      "name": "East · North campus",
+      "name": "East \u00b7 North campus",
       "x": 1449,
       "y": 718,
       "width": 238,
@@ -355,7 +355,7 @@
     },
     {
       "slug": "east-south-campus",
-      "name": "East · South campus",
+      "name": "East \u00b7 South campus",
       "x": 1559,
       "y": 821,
       "width": 314,
@@ -368,7 +368,7 @@
     },
     {
       "slug": "east-sports",
-      "name": "East · Sports grounds",
+      "name": "East \u00b7 Sports grounds",
       "x": 1439,
       "y": 843,
       "width": 294,
@@ -381,7 +381,7 @@
     },
     {
       "slug": "central-east-gardens",
-      "name": "Central · East gardens",
+      "name": "Central \u00b7 East gardens",
       "x": 1177,
       "y": 943,
       "width": 222,
@@ -391,6 +391,48 @@
         1007
       ],
       "boundarySource": "Mapped from client JPG"
+    },
+    {
+      "slug": "mid-park",
+      "name": "Mid Park",
+      "parentPhase": "Mid Yard",
+      "x": 1051.75,
+      "y": 841.75,
+      "width": 137.25,
+      "height": 100.5,
+      "sample": [
+        1115,
+        898
+      ],
+      "assetScale": 4
+    },
+    {
+      "slug": "o-riva",
+      "name": "O Riva",
+      "parentPhase": "Mid Yard",
+      "x": 1114.5,
+      "y": 869.0,
+      "width": 186.75,
+      "height": 99.75,
+      "sample": [
+        1220,
+        922
+      ],
+      "assetScale": 4
+    },
+    {
+      "slug": "mid-yard-detail",
+      "name": "Mid Yard",
+      "parentPhase": "Mid Yard",
+      "x": 1165.0,
+      "y": 819.0,
+      "width": 110.0,
+      "height": 95.25,
+      "sample": [
+        1232,
+        857
+      ],
+      "assetScale": 4
     }
   ]
 }

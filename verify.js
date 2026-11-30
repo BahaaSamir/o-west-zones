@@ -21,7 +21,7 @@
       if (svg.dataset.active !== z.slug || !svg.classList.contains('is-active')) throw Error('wrong zone highlighted');
       if (rim.getAttribute('href') !== '#shape-' + z.slug) throw Error('incorrect outline');
       if (cut.getAttribute('href') !== 'assets/' + z.slug + '.png' || cut.getAttribute('visibility') !== 'visible') throw Error('missing active PNG');
-      if (image.naturalWidth !== z.width * 2 || image.naturalHeight !== z.height * 2) throw Error('incorrect PNG dimensions');
+      if (image.naturalWidth !== z.width * (z.assetScale || 2) || image.naturalHeight !== z.height * (z.assetScale || 2)) throw Error('incorrect PNG dimensions');
       results.push({ zone: z.name, pass: true });
     } catch (error) {
       results.push({ zone: z.name, pass: false, reason: error.message });

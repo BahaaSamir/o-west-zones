@@ -1,0 +1,79 @@
+name: Check published map
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/check-published-map.yml'
+      - 'index.html'
+      - 'assets/**'
+      - 'mid-yard/**'
+      - 'map.js'
+      - 'verify.js'
+      - 'styles.css'
+permissions: {}
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check the published phase map with Chrome
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          npm install --no-audit --no-fund --ignore-scripts playwright-core@1.51.1
+          node <<'TEST'
+          const assert = require('node:assert/strict');
+          const { chromium } = require('playwright-core');
+          (async () => {
+            const base = 'https://bahaasamir.github.io/o-west-zones/';
+            const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+            let published = false;
+            for (let i = 0; i < 40; i++) {
+              const response = await fetch(base + '?check=' + process.env.GITHUB_SHA + '-' + i);
+              if (response.ok && (await response.text()).includes('phase-map.png')) {
+                published = true;
+                break;
+              }
+              await delay(5000);
+            }
+            assert.ok(published, 'GitHub Pages must serve the new phase map');
+            const browser = await chromium.launch({executablePath:'/usr/bin/google-chrome', args:['--no-sandbox']});
+            try {
+              for (const viewport of [{width:1440,height:900},{width:430,height:850}]) {
+                const mobile = viewport.width === 430;
+                const page = await browser.newPage({viewport,hasTouch:mobile,isMobile:mobile});
+                await page.goto(base + '?verify=zones&rev=' + process.env.GITHUB_SHA);
+                await page.waitForSelector('#verification[data-passed]', {timeout:90000});
+                assert.equal(await page.locator('#verification').innerText(),'37/37 map targets passed');
+                const points = await page.evaluate(() => {
+                  const data = JSON.parse(document.querySelector('#zones').textContent);
+                  const matrix = document.querySelector('#map').getScreenCTM();
+                  return data.zones.map(z => {
+                    const pt = new DOMPoint(...z.sample).matrixTransform(matrix);
+                    return {slug:z.slug,x:pt.x,y:pt.y};
+                  });
+                });
+                for (const pt of points) {
+                  if (mobile) await page.touchscreen.tap(pt.x,pt.y);
+                  else await page.mouse.move(pt.x,pt.y);
+                  assert.equal(await page.locator('#map').getAttribute('data-active'),pt.slug);
+                }
+                const mid = points.find(pt => pt.slug === 'mid-yard');
+                if (mobile) await page.touchscreen.tap(mid.x,mid.y);
+                else await page.mouse.click(mid.x,mid.y);
+                await page.locator('#detail').click();
+                await page.waitForURL('**/mid-yard/index.html');
+                for (const label of ['Mid Park','O Riva','Mid Yard']) {
+                  assert.equal(await page.getByRole('button',{name:label,exact:true}).count(),1);
+                }
+                await page.getByRole('link',{name:'Full masterplan'}).click();
+                await page.waitForSelector('#map .hit');
+                assert.equal(await page.locator('#map .hit').count(),37);
+                console.log(viewport.width + 'px: 37 targets passed, Mid Yard detail and return passed');
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })().catch(error=>{console.error(error);process.exitCode=1});
+          TEST

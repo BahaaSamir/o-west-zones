@@ -6,7 +6,7 @@ const panel=document.querySelector('#selection'),caption=document.querySelector(
 const loaded=new Map();let active=null,pinned=null;
 function loadZone(z){
  if(!loaded.has(z.slug)){
-  const image=new Image();image.src='assets/'+z.slug+'.png?v=client-phases';
+  const image=new Image();image.src='assets/'+z.slug+'.png?v='+(z.assetRevision||'client-phases');
   loaded.set(z.slug,image.decode().then(()=>image).catch(error=>{loaded.delete(z.slug);throw error}));
  }
  return loaded.get(z.slug);
